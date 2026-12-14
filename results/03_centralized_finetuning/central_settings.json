@@ -1,0 +1,71 @@
+{
+  "run_size": "full",
+  "epochs": 20,
+  "imgsz": 640,
+  "batch": 16,
+  "optim": {
+    "optimizer": "SGD",
+    "lr0": 0.005,
+    "lrf": 1.0,
+    "momentum": 0.9,
+    "weight_decay": 0.0005,
+    "warmup_epochs": 0,
+    "cos_lr": false
+  },
+  "aug": {
+    "mosaic": 0.5,
+    "close_mosaic": 0,
+    "fliplr": 0.0,
+    "scale": 0.3,
+    "translate": 0.1,
+    "hsv_h": 0.015,
+    "hsv_s": 0.5,
+    "hsv_v": 0.3,
+    "degrees": 10.0,
+    "shear": 5.0
+  },
+  "freeze_layers": 0,
+  "seed": 0,
+  "conf": 0.2,
+  "iou_main": 0.5,
+  "iou_loose": 0.3,
+  "train_images": 3526,
+  "val_images": 475,
+  "baseline": "morsetechlab/yolov11-license-plate-detection license-plate-finetune-v1n.pt",
+  "datasets": {
+    "EALPR (Egypt, Arabic)": "github.com/ahmedramadan96/EALPR, academic use with citation",
+    "UC3M-LP (Spain, European layout)": "zenodo.org/records/17152029, ODbL (commercial use needs permission)",
+    "Lebanese Plates Detection v5": "universe.roboflow.com/gg-6ss5j/lebanese-plates-detection, ODbL v1.0; own group split"
+  },
+  "use_uc3m": true,
+  "max_side": 1280,
+  "use_leb": true,
+  "leb_test_frac": 0.25,
+  "extra_aug": {
+    "p_gray": 0.25,
+    "p_stretch": 0.25,
+    "p_rot90": 0.1
+  },
+  "train_by_dataset": {
+    "EALPR (Egypt)": 1733,
+    "Lebanese (Roboflow)": 403,
+    "UC3M-LP (Spain)": 1390
+  },
+  "training": {
+    "wall_min": 20.7,
+    "peak_gpu_MB": 2104,
+    "checkpoint": "best.pt"
+  },
+  "ultralytics": "8.4.215",
+  "torch": "2.11.0+cu128",
+  "device": "NVIDIA RTX 4000 Ada Generation",
+  "notes": [
+    "Training conditions are synthetic except real night photos; training recipe differs from the test recipe.",
+    "ealpr_night_real = 58 real night photos held out by duplicate cluster; never trained on.",
+    "uc3m_spain* groups come from the official UC3M-LP test split; never trained on.",
+    "lebanon* groups: Lebanese cars/listings held out by grouping (same photo, consecutive listing IDs, near-duplicates); never trained on.",
+    "Lebanese images are grayscale and stretched to 640x640 by the dataset author, from car-sale listings.",
+    "Checkpoint chosen on validation data only; test set untouched.",
+    "Single seed: differences of a few points may be noise."
+  ]
+}

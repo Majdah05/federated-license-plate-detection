@@ -1,0 +1,6 @@
+site,train_images,val_images,conditions,real_night
+S1_lebanon,403,45,"day, distant, low_quality, motion_blur, night",0
+S2_spain_day,234,33,day,0
+S3_spain_hard,1156,157,"distant, low_quality, motion_blur, night",222
+S4_egypt_day,347,48,day,0
+S5_egypt_hard,1386,192,"distant, low_quality, motion_blur, night",53

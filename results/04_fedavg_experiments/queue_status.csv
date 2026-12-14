@@ -1,0 +1,14 @@
+exp,name,status,minutes this session
+0,R10xE2,done,0.0
+A,R20xE1,done,0.0
+A,R5xE4,done,0.0
+A,R4xE5,done,0.0
+B,R10xE2_freeze-backbone,done,0.0
+B,R10xE2_freeze-all_but_head,done,0.0
+D,R10xE2_seed1,done,0.0
+D,R10xE2_seed2,done,0.0
+C,R10xE2_3of5,done,0.0
+E,R10xE2_lr0.0025,done,0.0
+E,R10xE2_lr0.01,done,0.0
+F,R5xE4_freeze-backbone,done,22.6
+F,R10xE4,done,43.5

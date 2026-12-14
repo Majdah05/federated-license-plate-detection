@@ -1,0 +1,14 @@
+# Detection and training
+ultralytics>=8.4
+torch>=2.11
+huggingface_hub
+# Homomorphic encryption (CKKS)
+tenseal==0.3.16
+# Data handling and plots
+numpy
+pandas
+pillow
+opencv-python-headless
+matplotlib
+# Running the notebooks
+jupyter

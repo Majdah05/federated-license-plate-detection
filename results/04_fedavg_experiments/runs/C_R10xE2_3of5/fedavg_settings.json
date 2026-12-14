@@ -1,0 +1,48 @@
+{
+  "experiment": "C",
+  "name": "R10xE2_3of5",
+  "description": "3 of 5 sites per round",
+  "run_size": "full",
+  "rounds": 10,
+  "local_epochs": 2,
+  "freeze_layers": 0,
+  "sites_per_round": 3,
+  "seed": 0,
+  "imgsz": 640,
+  "batch": 16,
+  "optim": {
+    "optimizer": "SGD",
+    "lr0": 0.005,
+    "lrf": 1.0,
+    "momentum": 0.9,
+    "weight_decay": 0.0005,
+    "warmup_epochs": 0,
+    "cos_lr": false
+  },
+  "aug": {
+    "mosaic": 0.5,
+    "close_mosaic": 0,
+    "fliplr": 0.0,
+    "scale": 0.3,
+    "translate": 0.1,
+    "hsv_h": 0.015,
+    "hsv_s": 0.5,
+    "hsv_v": 0.3,
+    "degrees": 10.0,
+    "shear": 5.0
+  },
+  "sites": {
+    "S1_lebanon": 403,
+    "S2_spain_day": 234,
+    "S3_spain_hard": 1156,
+    "S4_egypt_day": 347,
+    "S5_egypt_hard": 1386
+  },
+  "payload_MB_per_site_per_direction": 9.94,
+  "start_model": "original pretrained YOLOv11n (morsetechlab license-plate-finetune-v1n.pt)",
+  "reference": "v3 centralized model (same training images pooled, 20 epochs)",
+  "selection": "FedAvg: best round on all sites' validation images; each site alone: best epoch on its own validation images; never the test set",
+  "ultralytics": "8.4.215",
+  "torch": "2.11.0+cu128",
+  "device": "NVIDIA RTX 4000 Ada Generation"
+}

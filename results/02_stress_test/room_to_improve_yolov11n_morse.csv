@@ -1,0 +1,15 @@
+base,condition,recall@0.3,drop_vs_clean,room_to_improve
+ealpr_egypt,blur,0.922,0.058,no
+ealpr_egypt,clean,0.98,0.0,no
+ealpr_egypt,jpeg10,0.922,0.058,no
+ealpr_egypt,night,0.725,0.255,YES
+ealpr_egypt,small30,0.941,0.039,no
+ealpr_egypt,small50,0.98,0.0,no
+openalpr_br,clean,1.0,0.0,no
+openalpr_eu,clean,1.0,0.0,no
+openalpr_us,blur,0.58,0.4,YES
+openalpr_us,clean,0.98,0.0,no
+openalpr_us,jpeg10,0.9,0.08,no
+openalpr_us,night,0.76,0.22,YES
+openalpr_us,small30,0.8,0.18,YES
+openalpr_us,small50,0.92,0.06,no

@@ -1,0 +1,11 @@
+method,round,sites,comm_MB_cum,wall_min_cum,val_mAP50,val_mAP50_95,val_fitness
+fedavg_iid,1,iid1+iid2+iid3+iid4+iid5,99.4,3.0,0.857,0.5052,0.5052
+fedavg_iid,2,iid1+iid2+iid3+iid4+iid5,198.8,5.9,0.8808,0.5469,0.5469
+fedavg_iid,3,iid1+iid2+iid3+iid4+iid5,298.2,8.9,0.8915,0.5584,0.5584
+fedavg_iid,4,iid1+iid2+iid3+iid4+iid5,397.6,11.8,0.8932,0.5599,0.5599
+fedavg_iid,5,iid1+iid2+iid3+iid4+iid5,497.0,14.7,0.8974,0.5685,0.5685
+fedavg_iid,6,iid1+iid2+iid3+iid4+iid5,596.3,17.7,0.8971,0.568,0.568
+fedavg_iid,7,iid1+iid2+iid3+iid4+iid5,695.7,20.7,0.8977,0.5694,0.5694
+fedavg_iid,8,iid1+iid2+iid3+iid4+iid5,795.1,23.6,0.8959,0.5756,0.5756
+fedavg_iid,9,iid1+iid2+iid3+iid4+iid5,894.5,26.5,0.901,0.5748,0.5748
+fedavg_iid,10,iid1+iid2+iid3+iid4+iid5,993.9,29.5,0.9034,0.5764,0.5764

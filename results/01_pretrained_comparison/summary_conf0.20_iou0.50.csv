@@ -1,0 +1,7 @@
+model,group,images,gt,pred,tp,fp,fn,recall,precision,fp_per_image,images_with_miss,mean_infer_ms
+yolov11n_morse,ALL,100,101,105,96,9,5,0.95,0.914,0.09,5,23.3
+yolov11n_morse,ealpr_egypt,50,51,52,50,2,1,0.98,0.962,0.04,1,23.3
+yolov11n_morse,openalpr_us,50,50,53,46,7,4,0.92,0.868,0.14,4,23.3
+yolov8n_joker,ALL,100,101,111,98,13,3,0.97,0.883,0.13,3,20.6
+yolov8n_joker,ealpr_egypt,50,51,52,50,2,1,0.98,0.962,0.04,1,20.6
+yolov8n_joker,openalpr_us,50,50,59,48,11,2,0.96,0.814,0.22,2,20.6

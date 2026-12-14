@@ -1,0 +1,27 @@
+{
+  "models": {
+    "yolov8n_joker": {
+      "repo": "joker5914/yolov8n-license-plate",
+      "file": "best.pt"
+    },
+    "yolov11n_morse": {
+      "repo": "morsetechlab/yolov11-license-plate-detection",
+      "file": "license-plate-finetune-v1n.pt"
+    }
+  },
+  "conf": 0.2,
+  "imgsz": 640,
+  "iou_match": 0.5,
+  "device": "0",
+  "ultralytics": "8.4.215",
+  "torch": "2.14.1+cu130",
+  "groups": {
+    "ealpr_egypt": 50,
+    "openalpr_us": 50
+  },
+  "notes": [
+    "Test set used once at fixed settings.",
+    "Precision is a lower bound because some real plates in the images are unlabelled.",
+    "EALPR and OpenALPR may overlap with the detectors' training data."
+  ]
+}

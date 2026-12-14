@@ -1,0 +1,48 @@
+{
+  "models": {
+    "yolov11n_morse": {
+      "repo": "morsetechlab/yolov11-license-plate-detection",
+      "file": "license-plate-finetune-v1n.pt"
+    },
+    "yolov8n_joker": {
+      "repo": "joker5914/yolov8n-license-plate",
+      "file": "best.pt"
+    }
+  },
+  "conf": 0.2,
+  "imgsz": 640,
+  "iou_main": 0.5,
+  "iou_loose": 0.3,
+  "seed": 0,
+  "conditions": {
+    "small50": "shrink 0.5 on grey canvas",
+    "small30": "shrink 0.3 on grey canvas",
+    "night": "gamma 2.2 x 0.5 + Gaussian noise sigma 10",
+    "blur": "horizontal motion blur, 2% of width",
+    "jpeg10": "50% resolution + JPEG quality 10"
+  },
+  "groups": {
+    "ealpr_egypt": 50,
+    "openalpr_us": 50,
+    "openalpr_br": 50,
+    "openalpr_eu": 50,
+    "ealpr_egypt__small50": 50,
+    "ealpr_egypt__small30": 50,
+    "ealpr_egypt__night": 50,
+    "ealpr_egypt__blur": 50,
+    "ealpr_egypt__jpeg10": 50,
+    "openalpr_us__small50": 50,
+    "openalpr_us__small30": 50,
+    "openalpr_us__night": 50,
+    "openalpr_us__blur": 50,
+    "openalpr_us__jpeg10": 50
+  },
+  "ultralytics": "8.4.215",
+  "torch": "2.14.1+cu130",
+  "device": "0",
+  "notes": [
+    "Stress conditions are synthetic.",
+    "Precision is a lower bound (unlabelled background plates).",
+    "OpenALPR labels box mainly the characters; see IoU 0.3 results."
+  ]
+}

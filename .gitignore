@@ -1,0 +1,26 @@
+# Datasets, test-set builds and notebook work folders (not redistributed)
+*.zip
+build/
+notebooks/ALPR_test_set_v1/
+notebooks/ALPR_test_set_v2_new_regions/
+notebooks/FYP_ALPR_*/
+EALPR/
+benchmarks/
+UC3M-LP*/
+
+# Model weights (available on request)
+*.pt
+*.pth
+
+# Python and Jupyter
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.venv/
+venv/
+
+# OS and editors
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

@@ -1,0 +1,5 @@
+model,val mAP50,val mAP50-95
+plain FedAvg average (no encryption),0.9083,0.565
+"encrypted average, standard [60,40,40,60]",0.9083,0.565
+"encrypted average, compact [60,40,60]",0.9083,0.565
+"encrypted average, minimal [60,60]",0.9083,0.565

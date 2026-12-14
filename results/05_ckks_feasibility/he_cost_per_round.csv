@@ -1,0 +1,7 @@
+sent,CKKS setting,numbers per site (M),plain MB per site,ciphertexts per site,MB up per site,MB down per site,site encrypt s (avg),server add s,site decrypt s,size x plain,max abs error,mean abs error
+whole model,"standard [60,40,40,60]",2.61,9.94,637,203.09,203.08,2.68,2.38,0.74,20.4,3.02e-08,1.97e-09
+whole model,"compact [60,40,60]",2.61,9.94,637,142.98,142.98,1.75,1.17,0.51,14.4,2.74e-08,1.95e-09
+whole model,"minimal [60,60]",2.61,9.94,637,79.71,79.71,1.35,0.33,0.22,8.0,3.32e-08,1.97e-09
+neck + head only,"standard [60,40,40,60]",1.23,4.7,301,95.96,95.96,1.27,1.13,0.35,20.4,2.61e-08,1.96e-09
+neck + head only,"compact [60,40,60]",1.23,4.7,301,67.56,67.56,0.83,0.55,0.24,14.4,2.99e-08,1.96e-09
+neck + head only,"minimal [60,60]",1.23,4.7,301,37.67,37.67,0.63,0.15,0.1,8.0,2.59e-08,1.96e-09

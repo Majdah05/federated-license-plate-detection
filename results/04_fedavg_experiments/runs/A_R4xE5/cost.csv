@@ -1,0 +1,2 @@
+method,wall_min,peak_gpu_MB,comm_MB_total,rounds,note
+fedavg_noniid,21.2,2139,397.6,4,best round 4 (validation)

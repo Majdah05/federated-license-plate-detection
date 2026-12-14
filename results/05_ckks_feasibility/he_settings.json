@@ -1,0 +1,34 @@
+{
+  "library": "TenSEAL 0.3.16 (Microsoft SEAL)",
+  "scheme": "CKKS",
+  "poly_modulus_degree": 8192,
+  "slots_per_ciphertext": 4096,
+  "scale_bits": 40,
+  "configs": {
+    "standard [60,40,40,60]": [
+      60,
+      40,
+      40,
+      60
+    ],
+    "compact [60,40,60]": [
+      60,
+      40,
+      60
+    ],
+    "minimal [60,60]": [
+      60,
+      60
+    ]
+  },
+  "security": "128-bit (SEAL default; contexts weaker than 128-bit are refused)",
+  "protocol": "each site multiplies its update by n_k/N, encrypts with the shared public key and sends it; the server holds only the public context, adds the ciphertexts and returns the sum; sites decrypt with the shared secret key",
+  "site_updates": "the 5 site-alone models in FYP_ALPR_FedAvg_full_R10xE2 (stand-in for one round of site updates)",
+  "site_sizes": {
+    "S1_lebanon": 403,
+    "S2_spain_day": 234,
+    "S3_spain_hard": 1156,
+    "S4_egypt_day": 347,
+    "S5_egypt_hard": 1386
+  }
+}

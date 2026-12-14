@@ -1,0 +1,4 @@
+FedAvg setup,rounds,ALL recall,mAP50,"total MB, plain","total MB, HE standard","HE seconds per round, standard","total MB, HE compact","HE seconds per round, compact","total MB, HE minimal","HE seconds per round, minimal"
+"baseline 10 rounds x 2 epochs, whole model",10,0.828,0.873,994,20308,5.8,14298,3.4,7971,1.9
+"5 rounds x 4 epochs, whole model",5,0.837,0.885,497,10154,5.8,7149,3.4,3985,1.9
+"5 rounds x 4 epochs, neck + head only",5,0.813,0.87,235,4798,2.8,3378,1.6,1884,0.9

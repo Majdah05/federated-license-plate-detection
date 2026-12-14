@@ -1,0 +1,5 @@
+model,group,mAP50,mAP50_95
+yolov11n_morse,ealpr_egypt,0.985,0.688
+yolov11n_morse,openalpr_us,0.896,0.375
+yolov8n_joker,ealpr_egypt,0.979,0.429
+yolov8n_joker,openalpr_us,0.959,0.53

@@ -1,0 +1,8 @@
+method,wall_min,peak_gpu_MB,comm_MB_total,rounds,note
+local_S1_lebanon,2.3,2130,0.0,,"403 images, 20 epochs, own data only; best epoch on own validation"
+local_S2_spain_day,1.6,2079,0.0,,"234 images, 20 epochs, own data only; best epoch on own validation"
+local_S3_spain_hard,7.1,2079,0.0,,"1156 images, 20 epochs, own data only; best epoch on own validation"
+local_S4_egypt_day,2.2,2079,0.0,,"347 images, 20 epochs, own data only; best epoch on own validation"
+local_S5_egypt_hard,8.0,2100,0.0,,"1386 images, 20 epochs, own data only; best epoch on own validation"
+fedavg_noniid,23.5,2123,993.9,10.0,best round 10 (validation)
+fedavg_iid,29.5,2139,993.9,10.0,best round 10 (validation)
